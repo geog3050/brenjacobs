@@ -1,0 +1,67 @@
+mystr = input("Enter a string: ")
+
+if "A" in mystr:
+    print("yes")
+else:
+    print("no")
+Enter a string: Hello
+no 
+Enter a string: Apple
+yes
+
+
+mylist = [15, 42, 7, 89, 23, 56]
+
+mylist.sort()
+
+print("The sorted list is:", mylist)
+print("The second-largest number in the list is:", mylist[-2])
+
+
+mylist =  [12, 45, 7, 23, 45, 18, 90, 7]
+
+duplicates_found = False
+
+for value in mylist:
+    if mylist.count(value) > 1:
+        duplicates_found = True
+
+
+if duplicates_found:
+    print:("The list provided contains duplicate values.")
+else:
+    print("The list provided does not contain duplicate values.")
+
+newlist = list(set(mylist))
+
+print("The new list with duplicates removed is:", newlist)
+
+
+
+depths = {'Creek': 1.7, 'River': 4.2, 'Pond': 0.9, 'Lake': 3.1}
+
+site_name = input("Enter a site name: ")
+
+if site_name in depths:
+    print("The water depth at", site_name, "is", depths[site_name], "meters.")
+else:
+    print("The site was not found.")
+
+Enter a site name: River
+The water depth at River is 4.2 meters.
+
+
+
+sites = [['Creek', 1.5], ['River', 4.2], ['Pond', 0.9], ['Lake', 3.1]]
+
+found = False
+
+for site in sites:
+    if site[1] > 2:
+        print(site[0])
+        found = True
+
+if found == False:
+    print("No sites have water depths greater than 2 meters.")
+
+print('River')
