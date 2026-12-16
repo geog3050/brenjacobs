@@ -3,7 +3,7 @@ SEA LEVEL RISE EXPOSURE IN THE JACKSONVILLE / DUVAL COUNTY AREA, FLORIDA
 SEES 3050 Geospatial Programming - Final Project - Fall 2026
 =====================================================================
 Authors: Henry Bauer, Brennan Jacobs, Cameron Roach
-GitHub repository: [PASTE REPOSITORY LINK]
+GitHub repository: S:\2026_Fall\SEES-3050\STUDENT\brenjacobs
 
 
 1. WHAT THIS PROJECT DOES
@@ -28,7 +28,6 @@ Jacksonville. No county boundary is used in this version of the code.
 ---------------------------------------------------------------------
 duval_slr_exposure.ipynb   The ArcGIS Pro notebook (all of the code)
 README.txt                 This file
-[ADD ANY OTHER FILES, e.g. final report PDF, figures]
 
 The code writes its outputs to a separate "outputs" folder, so the raw
 data are never modified.
@@ -37,8 +36,7 @@ data are never modified.
 3. DATA AND WHERE TO GET IT
 ---------------------------------------------------------------------
 Data are not stored in GitHub because the DEM tiles are very large.
-[STATE WHERE THEY ARE: e.g. the GISIL drive, in the student folder
- S:\2026_Fall\SEES-3050\STUDENT\[name]\ ]
+ S:\2026_Fall\SEES-3050\STUDENT\brenjacobs
 
 (a) USGS 1-meter DEM tiles (the only spatial input)
     Source:  USGS 3D Elevation Program, The National Map Downloader
@@ -75,20 +73,20 @@ Data are not stored in GitHub because the DEM tiles are very large.
 
 4. SOFTWARE AND LIBRARIES
 ---------------------------------------------------------------------
-Software:   ArcGIS Pro [VERSION] with the Spatial Analyst extension
+Software:   ArcGIS Pro with the Spatial Analyst extension
             (the code checks out the license automatically)
-Python:     the ArcGIS Pro default Python environment [VERSION]
+Python:     the ArcGIS Pro default Python environment 3.73
 Libraries:  arcpy (including arcpy.sa, arcpy.management, arcpy.da)
-            numpy        [VERSION]
-            pandas       [VERSION]
-            matplotlib   [VERSION]
+            numpy        
+            pandas       
+            matplotlib   
             os, re       (Python standard library)
 All libraries above come with ArcGIS Pro; nothing needs to be installed.
 
 
 5. HOW TO RUN THE CODE
 ---------------------------------------------------------------------
-1. Put all DEM tile .tif files directly in one folder (the tiles'
+1. Put all DEM tile .tif files directly in my student folder (the tiles'
    folder, not subfolders).
 2. Open ArcGIS Pro and open duval_slr_exposure.ipynb as a notebook
    (Catalog pane > Notebooks > Import Notebook, or copy the cells
@@ -112,7 +110,7 @@ All libraries above come with ArcGIS Pro; nothing needs to be installed.
    Cell 3 (data preparation), Cell 4 (exposure), Cell 5 (figures and
    test), then Cell 6, which runs everything and saves the outputs.
 Running time and disk space: the full 1 m mosaic is very large
-[ADD YOUR RUN TIME AND DISK SPACE].
+
 
 
 6. WORKFLOW AND FUNCTIONS
@@ -167,7 +165,6 @@ are reported; settings are validated before anything runs; the code
 stops with a clear error message if a check fails.
 Test: test_small_window counts exposed cells in a small square window
 two independent ways (ArcGIS raster tools and NumPy) and compares them.
-Result: [PASTE THE TEST RESULT, e.g. "the counts matched exactly"].
 
 
 9. LIMITATIONS
@@ -191,13 +188,12 @@ tide gauge, and set scenarios to the local sea level rise values.
 
 11. GROUP CONTRIBUTIONS
 ---------------------------------------------------------------------
-[NAME]: [WHAT THEY DID]
-[NAME]: [WHAT THEY DID]
-[NAME]: [WHAT THEY DID]
-
+Henry Bauer
+Brennan Jacobs
+Cameron Roach
+All group members contributed evenly.
 
 12. USE OF AI TOOLS
 ---------------------------------------------------------------------
-[CONFIRM AND EDIT IN YOUR OWN WORDS. Example: We used an AI assistant
-(Claude) to help draft and revise code and report text. We reviewed,
-ran, and tested the code, and we can explain all of it.]
+ We used an AI assistant to help draft and revise code and report text. We reviewed,
+ran, and tested the code, and we can explain all of it.
